@@ -1,0 +1,8 @@
+{
+  "input_csv": "data/sales.csv",
+  "database": "output/warehouse.db",
+  "report": "output/run_report.json",
+  "quarantine_csv": "output/quarantine.csv",
+  "table": "sales_clean",
+  "max_iterations": 3
+}
